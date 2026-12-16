@@ -1,0 +1,232 @@
+### Chat Log: Combat 12/16 01:42 PM ###
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 67 points to Power.
+Wilsoflore scored a hit with Wizard's Fire on the Corrupted Crystal for 3,152 Fire damage to Morale.
+Wilsoflore scored a hit with Light of the Rising Dawn on the Corrupted Crystal for 198 Light damage to Morale.
+Wilsoflore scored a critical hit with Wizard's Fire Burn on the Corrupted Crystal for 1,255 Fire damage to Morale.
+Wilsoflore scored a critical hit with Wizard's Frost on the Corrupted Crystal for 2,659 Frost damage to Morale.
+Wilsoflore scored a critical hit with Wizard's Fire Burn on the Corrupted Crystal for 1,238 Fire damage to Morale.
+Wilsoflore scored a hit with Burning Embers on the Corrupted Crystal for 3,490 Fire damage to Morale.
+Wilsoflore scored a critical hit with Wizard's Fire Burn on the Corrupted Crystal for 1,259 Fire damage to Morale.
+Wilsoflore scored a hit with Smouldering Embers on the Corrupted Crystal for 1,425 Fire damage to Morale.
+Wilsoflore scored a hit with Smouldering Embers on the Corrupted Crystal for 632 Fire damage to Morale.
+Wilsoflore scored a hit with Wizard's Fire Burn on the Corrupted Crystal for 699 Fire damage to Morale.
+Wilsoflore scored a hit with Burning Embers on the Corrupted Crystal for 3,398 Fire damage to Morale.
+Wilsoflore scored a hit with Wizard's Frost on the Corrupted Crystal for 1,248 Frost damage to Morale.
+Wilsoflore scored a critical hit with Flaming Embers on the Corrupted Crystal for 5,486 Fire damage to Morale.
+Your mighty blow defeated the Corrupted Crystal.
+Wilsoflore scored a devastating hit with Sticky Gourd on the Crystal-enraged Warg for 11,412 Fire damage to Morale.
+Wilsoflore scored a hit with Sticky Gourd on the Crystal-enraged Warg for 3,730 Fire damage to Morale.
+Wilsoflore scored a hit with Smouldering Embers on the Crystal-enraged Warg for 1,057 Fire damage to Morale.
+Wilsoflore scored a critical hit with Improved Ignition - 1 on the Crystal-enraged Warg for 3,496 Lightning damage to Morale.
+Your mighty blow defeated the Crystal-enraged Warg.
+Wilsoflore scored a critical hit with Lightning Storm on the Crystal-enraged Warg for 16,213 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Crystal-enraged Warg for 5,209 Lightning damage to Morale.
+Wilsoflore scored a critical hit with Lightning Storm on the Crystal-enraged Warg for 8,591 Lightning damage to Morale.
+The Crystal-enraged Warg scored a hit with a mighty melee attack on Wilsoflore for 1,169 Common damage to Morale.
+Wilsoflore reflected 117 Fire damage to the Morale of the Crystal-enraged Warg.
+The Crystal-enraged Warg scored a hit with a minor melee attack on Wilsoflore for 649 Common damage to Morale.
+Wilsoflore reflected 117 Fire damage to the Morale of the Crystal-enraged Warg.
+The Crystal-enraged Warg scored a critical hit with a weak melee attack on Wilsoflore for 845 Common damage to Morale.
+Wilsoflore reflected 117 Fire damage to the Morale of the Crystal-enraged Warg.
+The Crystal-enraged Warg tried to use a melee double attack on Wilsoflore but he parried the attempt.
+The Crystal-enraged Warg tried to use a melee double attack on Wilsoflore but he evaded the attempt.
+Wilsoflore scored a hit with Ents go to War on the Crystal-enraged Warg for 16,292 Beleriand damage to Morale.
+The Crystal-enraged Warg tried to use a weak melee attack on Wilsoflore but he evaded the attempt.
+The Crystal-enraged Warg scored a partially parried hit with a mighty melee attack on Wilsoflore for 1,304 Common damage to Morale.
+Wilsoflore scored a hit with Light of the Rising Dawn on the Crystal-enraged Warg for 252 Light damage to Morale.
+The Crystal-enraged Warg scored a hit with a moderate melee attack on Wilsoflore for 810 Common damage to Morale.
+Wilsoflore scored a hit with Wizard's Fire on the Crystal-enraged Warg for 1,914 Fire damage to Morale.
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 73 points to Power.
+Wilsoflore tried to use Induce Feared on the Corrupted Crystal but it was immune to the attempt.
+Wilsoflore scored a hit with Wizard's Fire Burn on the Crystal-enraged Warg for 457 Fire damage to Morale.
+Wilsoflore scored a hit with Call to Bears on the Crystal-enraged Warg for 3,783 Beleriand damage to Morale.
+Wilsoflore scored a critical hit with Call to Bears on the Corrupted Crystal for 5,828 Beleriand damage to Morale.
+Wilsoflore scored a hit with Wizard's Frost on the Crystal-enraged Warg for 1,488 Frost damage to Morale.
+Wilsoflore scored a hit with Wizard's Fire Burn on the Crystal-enraged Warg for 478 Fire damage to Morale.
+The Crystal-enraged Warg scored a hit with a weak melee attack on Wilsoflore for 613 Common damage to Morale.
+The Bear missed trying to use Flanking Manoeuvre on the Crystal-enraged Warg.
+Wilsoflore scored a critical hit with Major Call - Harrying Flanks on the Crystal-enraged Warg for 1,522 Beleriand damage to Morale.
+The Crystal-enraged Warg scored a hit with Chilled on Wilsoflore for 789 Shadow damage to Morale.
+Your mighty blow defeated the Crystal-enraged Warg.
+Wilsoflore scored a critical hit with Lightning-charged Staff Strike on the Crystal-enraged Warg for 10,088 Lightning damage to Morale.
+The Crystal-enraged Warg scored a hit with Chilled on Wilsoflore for 789 Shadow damage to Morale.
+The Bear scored a hit with Bear's Swipe on the Crystal-enraged Warg for 291 Beleriand damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Crystal-enraged Warg for 3,815 Fire damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Corrupted Crystal for 6,089 Fire damage to Morale.
+The Crystal-enraged Warg scored a hit with a weak melee attack on Wilsoflore for 542 Common damage to Morale.
+Wilsoflore scored a hit with Power of Knowledge on the Crystal-enraged Warg.
+The Bear scored a hit with Bear's Strong Swipe on the Crystal-enraged Warg for 359 Beleriand damage to Morale.
+Wilsoflore tried to use Induce Rooted on the Corrupted Crystal but it was immune to the attempt.
+The Crystal-enraged Warg scored a hit with Chilled on Wilsoflore for 789 Shadow damage to Morale.
+The Crystal-enraged Warg tried to use Fright on Wilsoflore but he resisted the attempt.
+The Crystal-enraged Warg scored a hit with Dread on Wilsoflore.
+Wilsoflore applied a benefit with Ring of Fire on Wilsoflore.
+The Crystal-enraged Warg scored a hit with Chilled on Wilsoflore for 789 Shadow damage to Morale.
+Wilsoflore scored a hit with Ring of Fire on the Crystal-enraged Warg for 4,921 Fire damage to Morale.
+Wilsoflore tried to use Induce Dazed on the Corrupted Crystal but it was immune to the attempt.
+The Crystal-enraged Warg scored a hit with a weak melee attack on Wilsoflore for 589 Common damage to Morale.
+Wilsoflore scored a hit with Ring of Fire on the Crystal-enraged Warg for 4,921 Fire damage to Morale.
+Wilsoflore scored a hit with Bane Flare on the Corrupted Crystal.
+Wilsoflore scored a hit with Bane Flare on the Crystal-enraged Warg.
+Wilsoflore scored a hit with Light of the Rising Dawn on the Crystal-enraged Warg for 236 Light damage to Morale.
+Wilsoflore scored a hit with Ring of Fire on the Crystal-enraged Warg for 4,921 Fire damage to Morale.
+Wilsoflore scored a critical hit with Minor Call - Flank on the Corrupted Crystal for 646 Beleriand damage to Morale.
+Wilsoflore scored a hit with Ring of Fire on the Crystal-enraged Warg for 4,921 Fire damage to Morale.
+The Crystal-enraged Warg scored a hit with Chilled on Wilsoflore for 789 Shadow damage to Morale.
+Wilsoflore scored a critical hit with Lightning Strike on the Corrupted Crystal for 13,313 Lightning damage to Morale.
+Wilsoflore scored a hit with Ring of Fire on the Crystal-enraged Warg for 4,921 Fire damage to Morale.
+The Ring of Fire defeated the Crystal-enraged Warg.
+Wilsoflore scored a hit with Fierce Lightning on the Corrupted Crystal for 1,774 Fire damage to Morale.
+Wilsoflore scored a critical hit with Fierce Lightning on the Corrupted Crystal for 2,251 Fire damage to Morale.
+The Crystal-enraged Warg tried to use Chilled on Wilsoflore but he resisted the attempt.
+Wilsoflore scored a critical hit with Fierce Lightning on the Corrupted Crystal for 2,251 Fire damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Crystal-encrusted Warg for 4,418 Fire damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Corrupted Crystal for 5,273 Fire damage to Morale.
+Wilsoflore scored a hit with Fierce Lightning on the Corrupted Crystal for 1,774 Fire damage to Morale.
+Wilsoflore scored a hit with Wizard's Frost on the Crystal-encrusted Warg for 1,439 Frost damage to Morale.
+Wilsoflore scored a hit with Fierce Lightning on the Corrupted Crystal for 1,774 Fire damage to Morale.
+Your mighty blow defeated the Corrupted Crystal.
+Wilsoflore tried to use Induce Rooted on the Corrupted Crystal but it was immune to the attempt.
+Wilsoflore scored a hit with Lightning-charged Staff Strike on the Crystal-encrusted Warg for 3,926 Lightning damage to Morale.
+Wilsoflore scored a hit with Fierce Lightning on the Crystal-encrusted Warg for 1,201 Fire damage to Morale.
+Your mighty blow defeated the Crystal-encrusted Warg.
+Wilsoflore scored a hit with Lightning Strike on the Crystal-encrusted Warg for 6,609 Lightning damage to Morale.
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 63 points to Power.
+Wilsoflore scored a hit with Wizard's Fire on the Corrupted Crystal for 3,004 Fire damage to Morale.
+Wilsoflore scored a hit with Light of the Rising Dawn on the Corrupted Crystal for 211 Light damage to Morale.
+Wilsoflore scored a hit with Wizard's Fire on the Corrupted Crystal for 2,922 Fire damage to Morale.
+Wizard's Fire: Istari Power applied a critical heal to Wilsoflore restoring 133 points to Power.
+Wilsoflore scored a hit with Wizard's Fire Burn on the Corrupted Crystal for 671 Fire damage to Morale.
+Wilsoflore scored a hit with Burning Embers on the Corrupted Crystal for 3,715 Fire damage to Morale.
+Wilsoflore scored a hit with Wizard's Fire Burn on the Corrupted Crystal for 729 Fire damage to Morale.
+Wilsoflore scored a hit with Smouldering Embers on the Corrupted Crystal for 1,416 Fire damage to Morale.
+Wilsoflore scored a hit with Gust of Wind on the Corrupted Crystal for 3,283 Frost damage to Morale.
+Your mighty blow defeated the Corrupted Crystal.
+Wilsoflore scored a devastating hit with Burning Embers on the Corrupted Crystal for 9,522 Fire damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Crystal-encrusted Warg for 7,509 Lightning damage to Morale.
+Your mighty blow defeated the Crystal-encrusted Warg.
+Wilsoflore scored a critical hit with Lightning Storm on the Crystal-encrusted Warg for 9,702 Lightning damage to Morale.
+Wilsoflore scored a critical hit with Lightning Storm on the Crystal-encrusted Warg for 8,327 Lightning damage to Morale.
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 67 points to Power.
+Wilsoflore scored a hit with Wizard's Fire on the Corrupted Crystal for 3,235 Fire damage to Morale.
+Wilsoflore scored a hit with Wizard's Frost on the Corrupted Crystal for 1,395 Frost damage to Morale.
+Wilsoflore scored a hit with Wizard's Fire Burn on the Corrupted Crystal for 726 Fire damage to Morale.
+Wilsoflore scored a devastating hit with Burning Embers on the Corrupted Crystal for 9,522 Fire damage to Morale.
+Wilsoflore scored a hit with Wizard's Fire Burn on the Corrupted Crystal for 726 Fire damage to Morale.
+Wilsoflore scored a hit with Smouldering Embers on the Corrupted Crystal for 1,398 Fire damage to Morale.
+Your mighty blow defeated the Corrupted Crystal.
+Wilsoflore scored a critical hit with Gust of Wind on the Corrupted Crystal for 6,351 Frost damage to Morale.
+Your mighty blow defeated the Crystal-encrusted Warg.
+Wilsoflore scored a hit with Ents go to War on the Crystal-encrusted Warg for 18,241 Beleriand damage to Morale.
+Wilsoflore scored a hit with Light of the Rising Dawn on the Corrupted Crystal for 215 Light damage to Morale.
+Wilsoflore scored a hit with Nature's Fury on the Corrupted Crystal for 6,455 Frost damage to Morale.
+Wilsoflore scored a hit with Staff Sweep on the Corrupted Crystal for 3,048 Frost damage to Morale.
+Wilsoflore scored a hit with Staff Sweep on the Corrupted Crystal for 486 Beleriand damage to Morale.
+Wilsoflore scored a hit with Nature's Fury Frost on the Corrupted Crystal for 5,331 Frost damage to Morale.
+Wilsoflore scored a hit with Nature's Fury Frost on the Corrupted Crystal for 1,511 Frost damage to Morale.
+Your mighty blow defeated the Corrupted Crystal.
+Wilsoflore scored a critical hit with Lightning-charged Staff Strike on the Corrupted Crystal for 9,693 Lightning damage to Morale.
+The Crystal-encrusted Warg scored a hit with a weak melee attack on Wilsoflore for 459 Common damage to Morale.
+Wilsoflore scored a hit with Sticky Gourd on the Crystal-encrusted Warg for 5,152 Fire damage to Morale.
+The Crystal-encrusted Warg scored a hit with a melee double attack on Wilsoflore for 459 Common damage to Morale.
+The Crystal-encrusted Warg scored a hit with a melee double attack on Wilsoflore for 459 Common damage to Morale.
+Wilsoflore scored a hit with Sticky Gourd on the Crystal-encrusted Warg for 3,591 Fire damage to Morale.
+Wilsoflore scored a hit with Smouldering Embers on the Crystal-encrusted Warg for 1,035 Fire damage to Morale.
+Your mighty blow defeated the Crystal-encrusted Warg.
+Wilsoflore scored a hit with Cracked Earth on the Crystal-encrusted Warg for 4,538 Fire damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Crystal-encrusted Warg for 8,312 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Crystal-encrusted Warg for 4,794 Lightning damage to Morale.
+Your mighty blow defeated the Crystal-encrusted Warg.
+Wilsoflore scored a critical hit with Lightning Storm on the Crystal-encrusted Warg for 8,327 Lightning damage to Morale.
+Wilsoflore scored a hit with Light of the Rising Dawn on the Corrupted Crystal for 238 Light damage to Morale.
+Wilsoflore scored a devastating hit with Wizard's Frost on the Corrupted Crystal for 3,384 Frost damage to Morale.
+Wilsoflore scored a critical hit with Burning Embers on the Corrupted Crystal for 7,628 Fire damage to Morale.
+Wilsoflore scored a hit with Smouldering Embers on the Corrupted Crystal for 1,312 Fire damage to Morale.
+Wilsoflore scored a critical hit with Wizard's Fire on the Corrupted Crystal for 6,268 Fire damage to Morale.
+Wizard's Fire: Istari Power applied a critical heal to Wilsoflore restoring 110 points to Power.
+Wilsoflore scored a hit with Wizard's Fire Burn on the Corrupted Crystal for 679 Fire damage to Morale.
+Wilsoflore scored a hit with Flaming Embers on the Corrupted Crystal for 2,771 Fire damage to Morale.
+Wilsoflore scored a hit with Improved Ignition - 3 on the Corrupted Crystal for 10,688 Lightning damage to Morale.
+Wilsoflore scored a hit with Searing Embers on the Corrupted Crystal for 49 Fire damage to Morale.
+Your mighty blow defeated the Corrupted Crystal.
+Wilsoflore scored a hit with Lightning-charged Staff Strike on the Corrupted Crystal for 4,352 Lightning damage to Morale.
+Wilsoflore scored a hit with Ents go to War on the Crystal-enraged Warg for 17,841 Beleriand damage to Morale.
+Wilsoflore scored a hit with Ents go to War on the Corrupted Crystal for 15,474 Beleriand damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Crystal-enraged Warg for 3,624 Fire damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Corrupted Crystal for 6,242 Fire damage to Morale.
+Wilsoflore scored a critical hit with Power of Knowledge on the Crystal-enraged Warg.
+Wilsoflore tried to use Induce Rooted on the Corrupted Crystal but it was immune to the attempt.
+The Crystal-enraged Warg scored a hit with Dread on Wilsoflore.
+Wilsoflore scored a hit with Light of the Rising Dawn on the Crystal-enraged Warg for 274 Light damage to Morale.
+Your mighty blow defeated the Corrupted Crystal.
+Wilsoflore scored a hit with Sticky Gourd on the Crystal-enraged Warg for 4,721 Fire damage to Morale.
+Wilsoflore scored a hit with Sticky Gourd on the Corrupted Crystal for 7,479 Fire damage to Morale.
+Your mighty blow defeated the Crystal-enraged Warg.
+Wilsoflore scored a hit with Wizard's Fire on the Crystal-enraged Warg for 2,337 Fire damage to Morale.
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 61 points to Power.
+Wilsoflore scored a hit with Lightning Storm on the Crystal-encrusted Warg for 7,911 Lightning damage to Morale.
+Wilsoflore scored a critical hit with Lightning Storm on the Corrupted Crystal for 13,561 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Crystal-encrusted Warg for 4,892 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Corrupted Crystal for 3,608 Lightning damage to Morale.
+Your mighty blow defeated the Crystal-encrusted Warg.
+Wilsoflore scored a hit with Lightning Storm on the Crystal-encrusted Warg for 3,944 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Corrupted Crystal for 3,455 Lightning damage to Morale.
+Wilsoflore scored a hit with Fierce Lightning on the Corrupted Crystal for 1,774 Fire damage to Morale.
+Wilsoflore scored a critical hit with Fierce Lightning on the Corrupted Crystal for 2,251 Fire damage to Morale.
+Your mighty blow defeated the Corrupted Crystal.
+Wilsoflore applied a benefit with Ring of Fire on Wilsoflore.
+Wilsoflore scored a hit with Ring of Fire on Ramshar for 4,921 Fire damage to Morale.
+Wilsoflore scored a hit with Ring of Fire on Ramshar for 4,921 Fire damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on Ramshar for 4,261 Fire damage to Morale.
+Wilsoflore scored a hit with Ring of Fire on Ramshar for 4,921 Fire damage to Morale.
+Wilsoflore scored a hit with Light of the Rising Dawn on Ramshar for 242 Light damage to Morale.
+Ramshar scored a hit with a mighty melee attack on Wilsoflore for 1,143 Common damage to Morale.
+Wilsoflore reflected 117 Fire damage to the Morale of Ramshar.
+Wilsoflore scored a hit with Ring of Fire on Ramshar for 4,921 Fire damage to Morale.
+Wilsoflore scored a critical hit with Minor Call - Flank on the Corrupted Crystal for 646 Beleriand damage to Morale.
+Wilsoflore tried to use Induce Feared on the Corrupted Crystal but it was immune to the attempt.
+Wilsoflore scored a devastating hit with Call to Bears on the Corrupted Crystal for 7,590 Beleriand damage to Morale.
+Wilsoflore scored a hit with Ring of Fire on Ramshar for 4,921 Fire damage to Morale.
+Ramshar scored a hit with Melee Knockdown on Wilsoflore.
+Wilsoflore scored a hit with Ring of Fire on Ramshar for 4,921 Fire damage to Morale.
+Wilsoflore scored a hit with Ring of Fire on Ramshar for 4,921 Fire damage to Morale.
+Wilsoflore scored a hit with Ring of Fire on Ramshar for 4,921 Fire damage to Morale.
+The Ring of Fire defeated Ramshar.
+The Bear scored a hit with Flanking Manoeuvre on the Corrupted Crystal for 149 Beleriand damage to Morale.
+The Bear scored a hit with Bear's Swipe on the Corrupted Crystal for 244 Beleriand damage to Morale.
+The Bear scored a hit with Bear's Swipe on the Corrupted Crystal for 248 Beleriand damage to Morale.
+The Bear scored a hit with Bear's Swipe on the Corrupted Crystal for 240 Beleriand damage to Morale.
+The Bear scored a hit with Bear's Swipe on the Corrupted Crystal for 241 Beleriand damage to Morale.
+The Bear scored a hit with Flanking Manoeuvre on the Corrupted Crystal for 151 Beleriand damage to Morale.
+The Bear scored a hit with Bear's Swipe on the Corrupted Crystal for 246 Beleriand damage to Morale.
+The Bear scored a hit with Bear's Swipe on the Corrupted Crystal for 247 Beleriand damage to Morale.
+Wilsoflore scored a hit with a melee attack on the Corrupted Crystal for 130 Beleriand damage to Morale.
+Wilsoflore scored a hit with a melee attack on the Corrupted Crystal for 38 Beleriand damage to Morale.
+Wilsoflore scored a hit with Wizard's Frost on the Corrupted Crystal for 1,435 Frost damage to Morale.
+Wilsoflore scored a hit with Light of the Rising Dawn on the Corrupted Crystal for 232 Light damage to Morale.
+Wilsoflore scored a hit with a melee attack on the Corrupted Crystal for 146 Beleriand damage to Morale.
+Wilsoflore scored a hit with a melee attack on the Corrupted Crystal for 42 Beleriand damage to Morale.
+Wilsoflore scored a hit with Sticky Gourd on the Corrupted Crystal for 7,620 Fire damage to Morale.
+Wilsoflore scored a critical hit with a melee attack on the Corrupted Crystal for 248 Beleriand damage to Morale.
+Wilsoflore scored a critical hit with a melee attack on the Corrupted Crystal for 73 Beleriand damage to Morale.
+Wilsoflore scored a hit with Improved Ignition - 1 on the Corrupted Crystal for 1,559 Lightning damage to Morale.
+Your mighty blow defeated the Corrupted Crystal.
+Wilsoflore scored a hit with Lightning Strike on the Corrupted Crystal for 6,333 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Crystal-enraged Warg for 8,294 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Crystal-enraged Warg for 4,368 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Crystal-enraged Warg for 4,172 Lightning damage to Morale.
+Wilsoflore scored a critical hit with Fierce Lightning on the Crystal-enraged Warg for 1,523 Fire damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Crystal-enraged Warg for 3,868 Fire damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Corrupted Crystal for 5,576 Fire damage to Morale.
+Wilsoflore scored a hit with Fierce Lightning on the Crystal-enraged Warg for 1,201 Fire damage to Morale.
+Wilsoflore scored a hit with Fierce Lightning on the Crystal-enraged Warg for 1,201 Fire damage to Morale.
+Wilsoflore tried to use Induce Rooted on the Corrupted Crystal but it was immune to the attempt.
+Wilsoflore scored a hit with Shaken on the Crystal-enraged Warg for 10,690 Beleriand damage to Morale.
+Your mighty blow defeated the Crystal-enraged Warg.
+Wilsoflore scored a hit with Ents go to War on the Crystal-enraged Warg for 16,074 Beleriand damage to Morale.
+Wilsoflore scored a critical hit with Light of the Rising Dawn on the Corrupted Crystal for 378 Light damage to Morale.
+Wilsoflore scored a critical hit with Wizard's Fire on the Corrupted Crystal for 6,268 Fire damage to Morale.
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 56 points to Power.
+Wilsoflore scored a critical hit with Wizard's Fire Burn on the Corrupted Crystal for 1,186 Fire damage to Morale.
+Your mighty blow defeated the Corrupted Crystal.
+Wilsoflore scored a critical hit with Gust of Wind on the Corrupted Crystal for 6,032 Frost damage to Morale.

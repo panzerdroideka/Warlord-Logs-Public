@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=WILS Image Preparation Studio
+Comment=Start WILS-Studio for bildeanalyse, eksport og album art
+Exec=python3 /home/wils/Prosjekter/WILS-Studio/src/main.py
+Path=/home/wils/Prosjekter/WILS-Studio/src
+Icon=applications-graphics
+Terminal=false
+Categories=Graphics;AudioVideo;
