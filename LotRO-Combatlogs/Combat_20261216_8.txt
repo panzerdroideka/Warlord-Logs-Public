@@ -1,0 +1,74 @@
+### Chat Log: Combat 12/16 07:31 PM ###
+The Dourhand Excavator scored a hit with a weak melee attack on Wilsoflore for 430 Common damage to Morale.
+The Dourhand Excavator scored a critical hit with a moderate melee attack on Wilsoflore for 886 Common damage to Morale.
+The Dourhand Excavator scored a hit with a mighty thrown attack on Wilsoflore for 830 Common damage to Morale.
+The Dourhand Blaster scored a hit with a weak melee attack on Wilsoflore for 369 Common damage to Morale.
+The Dourhand Excavator tried to use a minor melee attack on Wilsoflore but he evaded the attempt.
+The Dourhand Excavator scored a hit with a weak melee attack on Wilsoflore for 430 Common damage to Morale.
+The Dourhand Excavator scored a hit with Serious Wound on Wilsoflore for 430 Common damage to Morale.
+The Dourhand Excavator scored a hit with Bleeding Axe on Wilsoflore.
+The Dourhand Blaster scored a hit with a moderate melee attack on Wilsoflore for 575 Common damage to Morale.
+The Dourhand Excavator scored a hit with a moderate melee attack on Wilsoflore for 592 Common damage to Morale.
+The Dourhand Excavator scored a hit with Serious Wound on Wilsoflore for 430 Common damage to Morale.
+The Dourhand Excavator scored a hit with a minor melee attack on Wilsoflore for 600 Common damage to Morale.
+The Dourhand Blaster scored a hit with a minor melee attack on Wilsoflore for 523 Common damage to Morale.
+The Dourhand Excavator scored a critical hit with a weak melee attack on Wilsoflore for 644 Common damage to Morale.
+The Dourhand Excavator scored a hit with a moderate melee attack on Wilsoflore for 659 Common damage to Morale.
+The Dourhand Excavator scored a critical hit with a weak melee attack on Wilsoflore for 718 Common damage to Morale.
+Your mighty blow defeated the Dourhand Excavator.
+Your mighty blow defeated the Dourhand Excavator.
+Your mighty blow defeated the Dourhand Excavator.
+Your mighty blow defeated the Dourhand Blaster.
+Wilsoflore scored a hit with Ents go to War on the Dourhand Blaster for 18,371 Beleriand damage to Morale.
+Wilsoflore scored a hit with Ents go to War on the Dourhand Excavator for 17,544 Beleriand damage to Morale.
+Wilsoflore scored a hit with Ents go to War on the Dourhand Excavator for 17,680 Beleriand damage to Morale.
+Wilsoflore scored a hit with Ents go to War on the Dourhand Excavator for 14,953 Beleriand damage to Morale.
+The Dourhand Excavator scored a hit with Serious Wound on Wilsoflore for 430 Common damage to Morale.
+The Dourhand Excavator scored a hit with Serious Wound on Wilsoflore for 430 Common damage to Morale.
+The Dourhand Excavator tried to use Serious Wound on Wilsoflore but he resisted the attempt.
+Wilsoflore scored a hit with Lightning Storm on the Dourhand Excavator for 7,831 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Dourhand Excavator for 4,835 Lightning damage to Morale.
+Your mighty blow defeated the Dourhand Excavator.
+Wilsoflore scored a critical hit with Lightning Storm on the Dourhand Excavator for 8,459 Lightning damage to Morale.
+The Dourhand Excavator scored a hit with Serious Wound on Wilsoflore for 430 Common damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Dourhand Excavator for 4,040 Fire damage to Morale.
+Wilsoflore scored a hit with Power of Knowledge on the Dourhand Excavator.
+Wilsoflore scored a critical hit with Power of Knowledge on the Dourhand Excavator for 5,706 Lightning damage to Morale.
+Power of Knowledge applied a heal to Wilsoflore restoring 195 points to Power.
+Wilsoflore scored a hit with Power of Knowledge on the Dourhand Excavator for 3,048 Lightning damage to Morale.
+Power of Knowledge applied a heal to Wilsoflore restoring 198 points to Power.
+The Dourhand Excavator scored a hit with a minor melee attack on Wilsoflore for 538 Common damage to Morale.
+Wilsoflore scored a hit with Power of Knowledge on the Dourhand Excavator for 3,356 Lightning damage to Morale.
+Power of Knowledge applied a heal to Wilsoflore restoring 200 points to Power.
+Your mighty blow defeated the Dourhand Excavator.
+Wilsoflore scored a critical hit with Wizard's Frost on the Dourhand Mine-overseer for 3,010 Frost damage to Morale.
+Wilsoflore scored a hit with Light of the Rising Dawn on the Dourhand Mine-overseer for 282 Light damage to Morale.
+Wilsoflore scored a critical hit with Wizard's Frost on the Dourhand Mine-overseer for 3,010 Frost damage to Morale.
+Wilsoflore scored a hit with Wizard's Frost on the Dourhand Mine-overseer for 1,579 Frost damage to Morale.
+The Dourhand Mine-overseer scored a partially evaded hit with a moderate melee attack on Wilsoflore for 731 Common damage to Morale.
+Wilsoflore scored a hit with Gust of Wind on the Dourhand Mine-overseer for 3,707 Frost damage to Morale.
+Wilsoflore scored a hit with Wizard's Frost on the Dourhand Mine-overseer for 1,619 Frost damage to Morale.
+The Dourhand Mine-overseer scored a hit with a moderate melee attack on Wilsoflore for 879 Common damage to Morale.
+Wilsoflore scored a critical hit with Wizard's Fire on the Dourhand Mine-overseer for 4,022 Fire damage to Morale.
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 59 points to Power.
+The Dourhand Mine-overseer scored a hit with Shield Bash on Wilsoflore.
+Wilsoflore scored a critical hit with Wizard's Fire Burn on the Dourhand Mine-overseer for 801 Fire damage to Morale.
+The Dourhand Mine-overseer scored a hit with a weak melee attack on Wilsoflore for 640 Common damage to Morale.
+Wilsoflore scored a hit with Wizard's Fire Burn on the Dourhand Mine-overseer for 482 Fire damage to Morale.
+Wilsoflore scored a hit with Light of the Rising Dawn on the Dourhand Mine-overseer for 257 Light damage to Morale.
+The Dourhand Mine-overseer scored a hit with a moderate melee attack on Wilsoflore for 879 Common damage to Morale.
+Wilsoflore scored a critical hit with Wizard's Fire Burn on the Dourhand Mine-overseer for 767 Fire damage to Morale.
+The Dourhand Mine-overseer missed trying to use a moderate swipe attack on Wilsoflore.
+Wilsoflore scored a hit with Wizard's Fire Burn on the Dourhand Mine-overseer for 461 Fire damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Dourhand Mine-overseer for 3,618 Fire damage to Morale.
+The Dourhand Mine-overseer scored a hit with a weak melee attack on Wilsoflore for 640 Common damage to Morale.
+The Dourhand Mine-overseer tried to use a moderate melee attack on Wilsoflore but he evaded the attempt.
+Wilsoflore scored a hit with Wizard's Fire on the Dourhand Mine-overseer for 2,015 Fire damage to Morale.
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 67 points to Power.
+Wilsoflore scored a critical hit with Wizard's Fire Burn on the Dourhand Mine-overseer for 849 Fire damage to Morale.
+The Dourhand Mine-overseer scored a partially evaded hit with a mighty melee attack on Wilsoflore for 1,243 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Dourhand Mine-overseer.
+Wilsoflore scored a hit with Burning Embers on the Dourhand Mine-overseer for 2,291 Fire damage to Morale.
+Wilsoflore scored a critical hit with Improved Ignition - 1 on the Dourhand Mine-overseer for 3,464 Lightning damage to Morale.
+Your mighty blow defeated the Dourhand Mine-overseer.
+Wilsoflore scored a critical hit with Lightning-charged Staff Strike on the Dourhand Mine-overseer for 10,454 Lightning damage to Morale.

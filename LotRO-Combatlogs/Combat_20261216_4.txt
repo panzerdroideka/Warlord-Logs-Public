@@ -1,73 +1,195 @@
-### Chat Log: Combat 12/16 12:34 PM ###
-Wilsoflore scored a hit with Lightning Storm on the Grímklettar Rock-breaker for 8,103 Lightning damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Grímklettar Rock-breaker for 4,269 Lightning damage to Morale.
-Your mighty blow defeated the Grímklettar Rock-breaker.
-Wilsoflore scored a critical hit with Lightning Storm on the Grímklettar Rock-breaker for 8,327 Lightning damage to Morale.
-The Grímklettar Rock-breaker scored a hit with Overhead Fist on Wilsoflore for 990 Common damage to Morale.
-Wilsoflore applied a benefit with Clever Escape on Wilsoflore.
-Wilsoflore scored a hit with Call to Lynx on the Grímklettar Rock-breaker for 6,978 Beleriand damage to Morale.
-Wilsoflore scored a critical hit with Savage Bleed on the Grímklettar Rock-breaker for 11,851 Beleriand damage to Morale.
-Your mighty blow defeated the Grímklettar Rock-breaker.
-Your mighty blow defeated the Grímklettar Warrior.
-Wilsoflore scored a hit with Ents go to War on the Grímklettar Warrior for 17,665 Beleriand damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Grímklettar Rock-breaker for 6,748 Lightning damage to Morale.
-Wilsoflore scored a critical hit with Lightning Storm on the Grímklettar Rock-breaker for 9,702 Lightning damage to Morale.
-Your mighty blow defeated the Grímklettar Rock-breaker.
-Wilsoflore scored a hit with Lightning Storm on the Grímklettar Rock-breaker for 3,577 Lightning damage to Morale.
-Your mighty blow defeated the Grímklettar Rock-breaker.
-Wilsoflore scored a hit with Ents go to War on the Grímklettar Rock-breaker for 17,744 Beleriand damage to Morale.
-Wilsoflore scored a hit with Cracked Earth on the Grímklettar Warrior for 4,287 Fire damage to Morale.
-Wilsoflore scored a critical hit with Power of Knowledge on the Grímklettar Warrior.
-Wilsoflore scored a critical hit with Power of Knowledge on the Grímklettar Warrior for 5,771 Lightning damage to Morale.
-Power of Knowledge applied a heal to Wilsoflore restoring 190 points to Power.
-Wilsoflore scored a hit with Power of Knowledge on the Grímklettar Warrior for 3,251 Lightning damage to Morale.
-Power of Knowledge applied a critical heal to Wilsoflore restoring 297 points to Power.
-Wilsoflore scored a hit with Power of Knowledge on the Grímklettar Warrior for 3,077 Lightning damage to Morale.
-Power of Knowledge applied a critical heal to Wilsoflore restoring 295 points to Power.
-Your mighty blow defeated the Grímklettar Warrior.
+### Chat Log: Combat 12/16 06:34 PM ###
+The Gundabad Black-arrow tried to use a minor melee attack on Wilsoflore but he evaded the attempt.
+The Gundabad Black-arrow scored a hit with a weak melee attack on Wilsoflore for 357 Common damage to Morale.
+The Gundabad Warrior scored a critical hit with a moderate melee attack on Wilsoflore for 936 Common damage to Morale.
+The Gundabad Warrior scored a hit with a weak melee attack on Wilsoflore for 455 Common damage to Morale.
+The Gundabad Warrior scored a partially evaded hit with a moderate melee attack on Wilsoflore for 564 Common damage to Morale.
+The Gundabad Warrior tried to use a minor melee attack on Wilsoflore but he evaded the attempt.
+The Gundabad Warrior scored a hit with a moderate melee attack on Wilsoflore for 626 Common damage to Morale.
+The Gundabad Black-arrow scored a hit with a weak ranged attack on Wilsoflore for 443 Common damage to Morale.
+The Gundabad Black-arrow tried to use Poison Arrow on Wilsoflore but he resisted the attempt.
+The Gundabad Black-arrow scored a partially evaded hit with Poison Arrow Attack on Wilsoflore.
+The Gundabad Warrior scored a partially parried hit with a weak melee attack on Wilsoflore for 448 Common damage to Morale.
+The Gundabad Black-arrow scored a hit with a weak ranged attack on Wilsoflore for 443 Common damage to Morale.
+The Gundabad Warrior scored a hit with a moderate melee attack on Wilsoflore for 626 Common damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Gundabad Warrior for 6,180 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Gundabad Warrior for 4,034 Lightning damage to Morale.
+Your mighty blow defeated the Gundabad Warrior.
+Wilsoflore scored a hit with Lightning Storm on the Gundabad Warrior for 3,772 Lightning damage to Morale.
+The Gundabad Black-arrow scored a critical hit with Fire Arrow Attack on Wilsoflore for 2,976 Fire damage to Morale.
+Your mighty blow defeated the Gundabad Black-arrow.
+Wilsoflore scored a devastating hit with Ents go to War on the Gundabad Black-arrow for 40,296 Beleriand damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Gundabad Warrior for 3,355 Fire damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Gundabad Black-arrow for 4,098 Fire damage to Morale.
+Wilsoflore scored a hit with Power of Knowledge on the Gundabad Warrior.
+Wilsoflore scored a hit with Power of Knowledge on the Gundabad Warrior for 2,630 Lightning damage to Morale.
+Power of Knowledge applied a heal to Wilsoflore restoring 195 points to Power.
+The Gundabad Warrior scored a hit with a weak melee attack on Wilsoflore for 436 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+Wilsoflore scored a hit with Power of Knowledge on the Gundabad Warrior for 2,638 Lightning damage to Morale.
+Power of Knowledge applied a critical heal to Wilsoflore restoring 298 points to Power.
+The Gundabad Black-arrow scored a hit with Poison Arrow Attack on Wilsoflore.
+Wilsoflore scored a hit with Power of Knowledge on the Gundabad Warrior for 2,726 Lightning damage to Morale.
+Power of Knowledge applied a heal to Wilsoflore restoring 208 points to Power.
+The Gundabad Warrior scored a hit with a moderate melee attack on Wilsoflore for 600 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+Wilsoflore scored a hit with Power of Knowledge on the Gundabad Warrior for 2,792 Lightning damage to Morale.
+Power of Knowledge applied a critical heal to Wilsoflore restoring 311 points to Power.
+Your mighty blow defeated the Gundabad Warrior.
+The Gundabad Black-arrow scored a hit with a weak ranged attack on Wilsoflore for 425 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+The Gundabad Black-arrow scored a hit with Poison Arrow on Wilsoflore for 318 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+Wilsoflore scored a hit with Light of the Rising Dawn on the Gundabad Black-arrow for 297 Light damage to Morale.
+The Gundabad Black-arrow scored a hit with a minor ranged attack on Wilsoflore for 531 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+The Gundabad Black-arrow scored a hit with Poison Arrow on Wilsoflore for 318 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+Wilsoflore scored a critical hit with Gust of Wind on the Gundabad Black-arrow for 6,999 Frost damage to Morale.
+Your mighty blow defeated the Gundabad Black-arrow.
+Wilsoflore scored a critical hit with Wizard's Frost on the Gundabad Black-arrow for 3,085 Frost damage to Morale.
+The Gundabad Black-arrow scored a hit with Poison Arrow on Wilsoflore for 318 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+Wilsoflore scored a hit with Sticky Gourd on the Gundabad Warrior for 3,765 Fire damage to Morale.
+Wilsoflore scored a hit with Wizard's Frost on the Gundabad Warrior for 1,330 Frost damage to Morale.
+Wilsoflore scored a hit with Sticky Gourd on the Gundabad Warrior for 3,088 Fire damage to Morale.
+Wilsoflore scored a critical hit with Smouldering Embers on the Gundabad Warrior for 1,671 Fire damage to Morale.
+The Gundabad Black-arrow scored a hit with Poison Arrow on Wilsoflore for 318 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+Wilsoflore scored a hit with Smouldering Embers on the Gundabad Warrior for 771 Fire damage to Morale.
+Wilsoflore scored a critical hit with Sticky Gourd on the Gundabad Warrior for 3,907 Fire damage to Morale.
+Your mighty blow defeated the Gundabad Warrior.
+Wilsoflore scored a hit with Burning Embers on the Gundabad Warrior for 2,014 Fire damage to Morale.
+The Gundabad Black-arrow scored a hit with Poison Arrow on Wilsoflore for 318 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+The Gundabad Black-arrow scored a hit with Poison Arrow on Wilsoflore for 332 Common damage to Morale.
+The Gundabad Black-arrow scored a hit with Poison Arrow on Wilsoflore for 332 Common damage to Morale.
+The Gundabad Black-arrow scored a hit with Poison Arrow on Wilsoflore for 332 Common damage to Morale.
+Wilsoflore scored a devastating hit with Cracked Earth on the Gundabad Warrior for 8,114 Fire damage to Morale.
+The Gundabad Black-arrow scored a hit with Poison Arrow on Wilsoflore for 332 Common damage to Morale.
+Wilsoflore scored a hit with Gust of Wind on the Gundabad Warrior for 2,867 Frost damage to Morale.
+Wilsoflore scored a hit with Burning Embers on the Gundabad Warrior for 2,068 Fire damage to Morale.
+The Gundabad Black-arrow scored a hit with Poison Arrow on Wilsoflore for 332 Common damage to Morale.
+Your mighty blow defeated the Gundabad Warrior.
+Wilsoflore scored a hit with Wizard's Fire on the Gundabad Warrior for 1,733 Fire damage to Morale.
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 62 points to Power.
+The Gundabad Black-arrow scored a hit with Poison Arrow on Wilsoflore for 332 Common damage to Morale.
+Wilsoflore scored a hit with Burning Embers on the Gundabad Black-arrow for 2,301 Fire damage to Morale.
+The Gundabad Black-arrow tried to use Poison Arrow on Wilsoflore but he resisted the attempt.
+Wilsoflore scored a hit with Smouldering Embers on the Gundabad Black-arrow for 1,022 Fire damage to Morale.
+Wilsoflore scored a hit with Nature's Fury on the Gundabad Black-arrow for 7,775 Frost damage to Morale.
+The Gundabad Black-arrow scored a hit with a weak ranged attack on Wilsoflore for 443 Common damage to Morale.
+Your mighty blow defeated the Gundabad Black-arrow.
+Wilsoflore scored a hit with Low Pressure on the Gundabad Black-arrow for 8,975 Frost damage to Morale.
+Your mighty blow defeated the Gundabad Black-arrow.
+Wilsoflore scored a critical hit with Lightning Storm on the Gundabad Black-arrow for 15,963 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Gundabad Black-arrow for 5,040 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Gundabad Black-arrow for 3,939 Lightning damage to Morale.
+Your mighty blow defeated the Gundabad Black-arrow.
+Wilsoflore scored a hit with Ents go to War on the Gundabad Black-arrow for 15,833 Beleriand damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Gundabad Warrior for 3,594 Fire damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Gundabad Warrior for 3,418 Fire damage to Morale.
+Wilsoflore scored a critical hit with Power of Knowledge on the Gundabad Warrior.
+Wilsoflore scored a hit with Power of Knowledge on the Gundabad Warrior for 2,853 Lightning damage to Morale.
+Power of Knowledge applied a critical heal to Wilsoflore restoring 293 points to Power.
+The Gundabad Warrior scored a partially evaded hit with a weak melee attack on Wilsoflore for 393 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+The Gundabad Warrior scored a hit with a weak melee attack on Wilsoflore for 436 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+Wilsoflore scored a hit with Power of Knowledge on the Gundabad Warrior for 2,709 Lightning damage to Morale.
+Power of Knowledge applied a heal to Wilsoflore restoring 210 points to Power.
+Wilsoflore scored a hit with Power of Knowledge on the Gundabad Warrior for 2,581 Lightning damage to Morale.
+Power of Knowledge applied a critical heal to Wilsoflore restoring 302 points to Power.
+The Gundabad Warrior scored a hit with a moderate melee attack on Wilsoflore for 600 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+The Gundabad Warrior scored a hit with a minor melee attack on Wilsoflore for 545 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+Wilsoflore scored a hit with Power of Knowledge on the Gundabad Warrior for 2,656 Lightning damage to Morale.
+Power of Knowledge applied a heal to Wilsoflore restoring 205 points to Power.
+Your mighty blow defeated the Gundabad Warrior.
+The Gundabad Warrior scored a hit with a weak melee attack on Wilsoflore for 436 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
 Wilsoflore applied a benefit with Ring of Fire on Wilsoflore.
-Wilsoflore scored a hit with Ring of Fire on the Grímklettar Rock-breaker for 4,776 Fire damage to Morale.
-Wilsoflore scored a hit with Ring of Fire on the Grímklettar Rock-breaker for 4,776 Fire damage to Morale.
-Wilsoflore scored a hit with Ring of Fire on the Grímklettar Rock-breaker for 4,776 Fire damage to Morale.
-The Grímklettar Rock-breaker scored a hit with a minor swipe attack on Wilsoflore for 619 Common damage to Morale.
-Wilsoflore scored a hit with Wizard's Frost on the Grímklettar Rock-breaker for 1,495 Frost damage to Morale.
-Wilsoflore scored a hit with Ring of Fire on the Grímklettar Rock-breaker for 4,776 Fire damage to Morale.
-The Ring of Fire defeated the Grímklettar Rock-breaker.
-Wilsoflore scored a hit with Ents go to War on the Grímklettar Rock-breaker for 15,234 Beleriand damage to Morale.
-Your mighty blow defeated the Grímklettar Rock-breaker.
-Wilsoflore scored a hit with Burning Embers on the Grímklettar Rock-breaker for 2,148 Fire damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Grímklettar Warrior for 6,849 Lightning damage to Morale.
-Your mighty blow defeated the Grímklettar Warrior.
-Wilsoflore scored a critical hit with Lightning Storm on the Grímklettar Warrior for 9,702 Lightning damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Grímklettar Warrior for 4,164 Lightning damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Grímklettar Rock-breaker for 7,299 Lightning damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Grímklettar Rock-breaker for 4,144 Lightning damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Grímklettar Rock-breaker for 3,565 Lightning damage to Morale.
-Wilsoflore scored a hit with Fierce Lightning on the Grímklettar Rock-breaker for 1,165 Fire damage to Morale.
-Your mighty blow defeated the Grímklettar Rock-breaker.
-Wilsoflore scored a hit with Burning Embers on the Grímklettar Rock-breaker for 2,095 Fire damage to Morale.
-Your mighty blow defeated the Grímklettar Stone-shaper.
-Wilsoflore scored a hit with Ents go to War on the Grímklettar Stone-shaper for 16,728 Beleriand damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Grímklettar Warrior for 7,611 Lightning damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Grímklettar Warrior for 4,427 Lightning damage to Morale.
-Your mighty blow defeated the Grímklettar Warrior.
-Wilsoflore scored a hit with Lightning Storm on the Grímklettar Warrior for 4,073 Lightning damage to Morale.
-The Grímklettar Rock-breaker scored a hit with a moderate swipe attack on Wilsoflore for 680 Common damage to Morale.
-Your mighty blow defeated the Grímklettar Rock-breaker.
-Wilsoflore scored a critical hit with Ents go to War on the Grímklettar Rock-breaker for 30,019 Beleriand damage to Morale.
-The Grímklettar Stone-shaper scored a hit with a weak ranged attack on Wilsoflore for 507 Common damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Grímklettar Stone-shaper for 7,320 Lightning damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Grímklettar Stone-shaper for 4,353 Lightning damage to Morale.
-Your mighty blow defeated the Grímklettar Stone-shaper.
-Wilsoflore scored a hit with Lightning Storm on the Grímklettar Stone-shaper for 3,677 Lightning damage to Morale.
-Your mighty blow defeated the Grímklettar Rock-breaker.
-Wilsoflore scored a hit with Ents go to War on the Grímklettar Rock-breaker for 17,282 Beleriand damage to Morale.
-Wilsoflore scored a critical hit with Cracked Earth on the Grímklettar Warrior for 7,111 Fire damage to Morale.
-Wilsoflore scored a critical hit with Power of Knowledge on the Grímklettar Warrior.
-Wilsoflore scored a hit with Power of Knowledge on the Grímklettar Warrior for 3,334 Lightning damage to Morale.
-Power of Knowledge applied a heal to Wilsoflore restoring 193 points to Power.
-Wilsoflore scored a hit with Power of Knowledge on the Grímklettar Warrior for 3,072 Lightning damage to Morale.
-Power of Knowledge applied a critical heal to Wilsoflore restoring 281 points to Power.
-Wilsoflore scored a hit with Power of Knowledge on the Grímklettar Warrior for 3,333 Lightning damage to Morale.
-Power of Knowledge applied a critical heal to Wilsoflore restoring 290 points to Power.
-Your mighty blow defeated the Grímklettar Warrior.
+Wilsoflore scored a hit with Ring of Fire on the Gundabad Warrior for 4,922 Fire damage to Morale.
+The Gundabad Warrior scored a hit with a moderate melee attack on Wilsoflore for 600 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+Wilsoflore scored a hit with Ring of Fire on the Gundabad Warrior for 4,922 Fire damage to Morale.
+The Ring of Fire defeated the Gundabad Warrior.
+Wilsoflore scored a hit with Cracked Earth on the Gundabad Black-arrow for 4,276 Fire damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Gundabad Warrior for 3,444 Fire damage to Morale.
+The Gundabad Black-arrow scored a partially evaded hit with a moderate ranged attack on Wilsoflore for 526 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+Wilsoflore scored a hit with Call to Lynx on the Gundabad Black-arrow for 8,072 Beleriand damage to Morale.
+The Gundabad Warrior scored a hit with a weak melee attack on Wilsoflore for 436 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+Your mighty blow defeated the Gundabad Black-arrow.
+Wilsoflore scored a hit with Minor Call - Flank on the Gundabad Black-arrow for 406 Beleriand damage to Morale.
+The Gundabad Warrior scored a critical hit with a moderate melee attack on Wilsoflore for 898 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+Wilsoflore scored a hit with Light of the Rising Dawn on the Gundabad Warrior for 226 Light damage to Morale.
+The Gundabad Warrior scored a hit with a minor melee attack on Wilsoflore for 569 Common damage to Morale.
+Wilsoflore scored a hit with Burning Embers on the Gundabad Warrior for 2,077 Fire damage to Morale.
+The Gundabad Warrior scored a hit with a moderate melee attack on Wilsoflore for 626 Common damage to Morale.
+Wilsoflore scored a hit with Improved Ignition - 1 on the Gundabad Warrior for 1,515 Lightning damage to Morale.
+Wilsoflore scored a hit with Smouldering Embers on the Gundabad Warrior for 582 Fire damage to Morale.
+Wilsoflore scored a hit with Lightning-charged Staff Strike on the Gundabad Warrior for 3,784 Lightning damage to Morale.
+Wilsoflore scored a hit with Major Call - Harrying Flanks on the Gundabad Warrior for 718 Beleriand damage to Morale.
+Your mighty blow defeated the Gundabad Warrior.
+Wilsoflore scored a hit with Wizard's Fire on the Gundabad Warrior for 2,022 Fire damage to Morale.
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 58 points to Power.
+Wilsoflore scored a hit with Cracked Earth on the Gundabad Warrior for 3,309 Fire damage to Morale.
+Wilsoflore scored a hit with Sticky Gourd on the Gundabad Warrior for 3,683 Fire damage to Morale.
+Wilsoflore scored a hit with Smouldering Embers on the Gundabad Warrior for 507 Fire damage to Morale.
+Wilsoflore scored a hit with Wizard's Fire on the Gundabad Warrior for 1,632 Fire damage to Morale.
+The Gundabad Warrior scored a hit with a minor melee attack on Wilsoflore for 545 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+Wilsoflore scored a hit with Sticky Gourd on the Gundabad Warrior for 3,052 Fire damage to Morale.
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 72 points to Power.
+Wilsoflore scored a hit with Wizard's Fire Burn on the Gundabad Warrior for 398 Fire damage to Morale.
+Wilsoflore scored a hit with Flaming Embers on the Gundabad Warrior for 1,657 Fire damage to Morale.
+Your mighty blow defeated the Gundabad Warrior.
+Your mighty blow defeated the Gundabad Black-arrow.
+Wilsoflore scored a critical hit with Ents go to War on the Gundabad Black-arrow for 31,004 Beleriand damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Gundabad Warrior for 3,224 Fire damage to Morale.
+Wilsoflore scored a hit with Power of Knowledge on the Gundabad Warrior.
+The Gundabad Warrior scored a critical hit with a moderate melee attack on Wilsoflore for 898 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+Wilsoflore scored a critical hit with Burning Embers on the Gundabad Warrior for 4,391 Fire damage to Morale.
+The Gundabad Warrior scored a hit with a minor melee attack on Wilsoflore for 545 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+Wilsoflore scored a hit with Light of the Rising Dawn on the Gundabad Warrior for 247 Light damage to Morale.
+Wilsoflore scored a critical hit with Smouldering Embers on the Gundabad Warrior for 1,721 Fire damage to Morale.
+Your mighty blow defeated the Gundabad Warrior.
+Wilsoflore scored a critical hit with Wizard's Fire on the Gundabad Warrior for 3,771 Fire damage to Morale.
+Wizard's Fire: Istari Power applied a critical heal to Wilsoflore restoring 121 points to Power.
+Wilsoflore scored a critical hit with Cracked Earth on the Gundabad Warrior for 6,243 Fire damage to Morale.
+Wilsoflore scored a hit with Wizard's Frost on the Gundabad Warrior for 1,161 Frost damage to Morale.
+Wilsoflore scored a hit with Wizard's Fire on the Gundabad Warrior for 1,930 Fire damage to Morale.
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 73 points to Power.
+Wilsoflore scored a hit with Wizard's Fire Burn on the Gundabad Warrior for 408 Fire damage to Morale.
+Wilsoflore scored a hit with Gust of Wind on the Gundabad Warrior for 2,661 Frost damage to Morale.
+Your mighty blow defeated the Gundabad Warrior.
+Wilsoflore scored a hit with Sticky Gourd on the Gundabad Warrior for 3,894 Fire damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Gundabad Warrior for 3,116 Fire damage to Morale.
+Wilsoflore scored a hit with Light of the Rising Dawn on the Gundabad Warrior for 211 Light damage to Morale.
+Wilsoflore scored a hit with Wizard's Frost on the Gundabad Warrior for 1,268 Frost damage to Morale.
+The Gundabad Warrior scored a partially parried hit with a weak melee attack on Wilsoflore for 448 Common damage to Morale.
+Wilsoflore scored a hit with Gust of Wind on the Gundabad Warrior for 3,185 Frost damage to Morale.
+The Gundabad Warrior scored a hit with a moderate melee attack on Wilsoflore for 626 Common damage to Morale.
+Wilsoflore scored a hit with Nature's Fury on the Gundabad Warrior for 5,427 Frost damage to Morale.
+Your mighty blow defeated the Gundabad Warrior.
+Wilsoflore scored a hit with Low Pressure on the Gundabad Warrior for 7,601 Frost damage to Morale.
+Wilsoflore scored a devastating hit with Lightning Storm on the Hand of Gorgar for 21,025 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Gundabad Black-arrow for 7,987 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Gundabad Black-arrow for 8,173 Lightning damage to Morale.
+Your mighty blow defeated the Gundabad Black-arrow.
+Wilsoflore scored a critical hit with Lightning Storm on the Hand of Gorgar for 10,191 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Gundabad Black-arrow for 4,539 Lightning damage to Morale.
+Wilsoflore scored a critical hit with Lightning Storm on the Gundabad Black-arrow for 10,558 Lightning damage to Morale.
+Your mighty blow defeated the Gundabad Black-arrow.
+Wilsoflore scored a critical hit with Lightning Storm on the Hand of Gorgar for 8,748 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Gundabad Black-arrow for 3,918 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Gundabad Black-arrow for 4,023 Lightning damage to Morale.
+Wilsoflore scored a hit with Fierce Lightning on the Hand of Gorgar for 1,308 Fire damage to Morale.
+Your mighty blow defeated the Hand of Gorgar.
+Wilsoflore scored a hit with Ents go to War on the Hand of Gorgar for 15,696 Beleriand damage to Morale.

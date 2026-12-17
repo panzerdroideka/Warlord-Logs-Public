@@ -1,73 +1,182 @@
-### Chat Log: Combat 12/16 12:04 PM ###
-Your mighty blow defeated the Sul Madásh Rat.
-Wilsoflore scored a devastating hit with Lightning Storm on the Sul Madásh Rat for 20,402 Lightning damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Sul Madásh Rat for 4,616 Lightning damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Sul Madásh Rat for 4,146 Lightning damage to Morale.
-Your mighty blow defeated the Sul Madásh Rat.
-Wilsoflore scored a hit with Ents go to War on the Sul Madásh Rat for 16,693 Beleriand damage to Morale.
-Wilsoflore scored a hit with Cracked Earth on the Sul Madásh Rat for 4,032 Fire damage to Morale.
-Wilsoflore scored a hit with Power of Knowledge on the Sul Madásh Rat.
-Wilsoflore scored a critical hit with Power of Knowledge on the Sul Madásh Rat for 5,617 Lightning damage to Morale.
-Power of Knowledge applied a critical heal to Wilsoflore restoring 293 points to Power.
-Your mighty blow defeated the Sul Madásh Rat.
-Wilsoflore scored a hit with Cracked Earth on the Sul Madásh Rat for 4,299 Fire damage to Morale.
-Wilsoflore scored a critical hit with Light of the Rising Dawn on the Sul Madásh Rat for 456 Light damage to Morale.
-The Sul Madásh Rat tried to use a melee double attack on Wilsoflore but he parried the attempt.
-The Sul Madásh Rat scored a hit with a melee double attack on Wilsoflore for 226 Common damage to Morale.
-Wilsoflore reflected 117 Fire damage to the Morale of the Sul Madásh Rat.
-Wilsoflore scored a hit with Burning Embers on the Sul Madásh Rat for 2,381 Fire damage to Morale.
-Your mighty blow defeated the Sul Madásh Rat.
-Wilsoflore scored a hit with Call to Ravens on the Sul Madásh Rat for 4,675 Beleriand damage to Morale.
-Your mighty blow defeated the Sul Madásh Rat.
-Wilsoflore scored a critical hit with Sticky Gourd on the Sul Madásh Rat for 9,189 Fire damage to Morale.
-Your mighty blow defeated the Sul Madásh Rat.
-Wilsoflore scored a devastating hit with Lightning Storm on the Sul Madásh Rat for 20,402 Lightning damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Sul Madásh Rat for 4,695 Lightning damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Sul Madásh Rat for 3,672 Lightning damage to Morale.
-Your mighty blow defeated the Sul Madásh Rat.
-Wilsoflore scored a hit with Ents go to War on the Sul Madásh Rat for 16,552 Beleriand damage to Morale.
-Wilsoflore scored a hit with Cracked Earth on the Sul Madásh Rat for 3,859 Fire damage to Morale.
-Wilsoflore scored a hit with Power of Knowledge on the Sul Madásh Rat.
-Wilsoflore scored a critical hit with Power of Knowledge on the Sul Madásh Rat for 5,683 Lightning damage to Morale.
-Power of Knowledge applied a heal to Wilsoflore restoring 206 points to Power.
-Your mighty blow defeated the Sul Madásh Rat.
-Wilsoflore scored a hit with Cracked Earth on the Sul Madásh Rat for 4,324 Fire damage to Morale.
-Your mighty blow defeated the Sul Madásh Rat.
-Wilsoflore scored a critical hit with Lightning Strike on the Sul Madásh Rat for 15,879 Lightning damage to Morale.
-Wilsoflore scored a hit with Light of the Rising Dawn on the Sul Madásh Rat for 234 Light damage to Morale.
-Your mighty blow defeated the Sul Madásh Rat.
-Wilsoflore scored a devastating hit with Sticky Gourd on the Sul Madásh Rat for 11,870 Fire damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Sul Madásh Rat for 7,946 Lightning damage to Morale.
-Your mighty blow defeated the Sul Madásh Rat.
-Wilsoflore scored a hit with Lightning Storm on the Sul Madásh Rat for 4,498 Lightning damage to Morale.
-Wilsoflore scored a critical hit with Lightning Storm on the Sul Madásh Rat for 8,594 Lightning damage to Morale.
-Your mighty blow defeated the Sul Madásh Rat.
-Wilsoflore scored a critical hit with Ents go to War on the Sul Madásh Rat for 31,113 Beleriand damage to Morale.
-Wilsoflore scored a hit with Cracked Earth on the Sul Madásh Rat for 4,348 Fire damage to Morale.
-Wilsoflore scored a hit with Power of Knowledge on the Sul Madásh Rat.
-Wilsoflore scored a critical hit with Power of Knowledge on the Sul Madásh Rat for 5,815 Lightning damage to Morale.
-Power of Knowledge applied a heal to Wilsoflore restoring 190 points to Power.
-Your mighty blow defeated the Sul Madásh Rat.
-Wilsoflore scored a hit with Cracked Earth on the Sul Madásh Rat for 4,164 Fire damage to Morale.
+### Chat Log: Combat 12/16 06:24 PM ###
+The Gundabad Black-arrow scored a critical hit with a minor ranged attack on Wilsoflore for 828 Common damage to Morale.
+The Gundabad Black-arrow scored a hit with a moderate ranged attack on Wilsoflore for 609 Common damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Gundabad Black-arrow for 6,839 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Gundabad Black-arrow for 4,307 Lightning damage to Morale.
+Your mighty blow defeated the Gundabad Black-arrow.
+Wilsoflore scored a hit with Lightning Storm on the Gundabad Black-arrow for 4,061 Lightning damage to Morale.
+Wilsoflore scored a hit with Ents go to War on the Gundabad Warrior for 13,341 Beleriand damage to Morale.
+Wilsoflore scored a critical hit with Power of Knowledge on the Gundabad Warrior.
+Wilsoflore scored a hit with Power of Knowledge on the Gundabad Warrior for 2,644 Lightning damage to Morale.
+Power of Knowledge applied a critical heal to Wilsoflore restoring 312 points to Power.
+Your mighty blow defeated the Gundabad Warrior.
+Wilsoflore scored a critical hit with Cracked Earth on the Gundabad Black-arrow for 7,345 Fire damage to Morale.
+Wilsoflore scored a critical hit with Light of the Rising Dawn on the Gundabad Black-arrow for 467 Light damage to Morale.
+The Gundabad Black-arrow scored a hit with a minor ranged attack on Wilsoflore for 531 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+The Gundabad Black-arrow scored a hit with a weak ranged attack on Wilsoflore for 425 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+Wilsoflore scored a hit with Gust of Wind on the Gundabad Black-arrow for 3,255 Frost damage to Morale.
+Your mighty blow defeated the Gundabad Black-arrow.
+Wilsoflore scored a hit with Wizard's Frost on the Gundabad Black-arrow for 1,391 Frost damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Gundabad Black-arrow for 4,052 Fire damage to Morale.
+The Gundabad Black-arrow scored a hit with a minor ranged attack on Wilsoflore for 531 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+Wilsoflore scored a hit with Sticky Gourd on the Gundabad Black-arrow for 4,491 Fire damage to Morale.
+Your mighty blow defeated the Gundabad Black-arrow.
+Wilsoflore scored a critical hit with Burning Embers on the Gundabad Black-arrow for 5,395 Fire damage to Morale.
 Wilsoflore applied a benefit with Ring of Fire on Wilsoflore.
-Wilsoflore scored a hit with Ring of Fire on the Sul Madásh Rat for 4,921 Fire damage to Morale.
-The Ring of Fire defeated the Sul Madásh Rat.
-Wilsoflore scored a hit with Light of the Rising Dawn on the Sul Madásh Rat for 266 Light damage to Morale.
-Wilsoflore scored a hit with Minor Call - Flank on the Sul Madásh Rat for 334 Beleriand damage to Morale.
-Wilsoflore scored a hit with Major Call - Harrying Flanks on the Sul Madásh Rat for 816 Beleriand damage to Morale.
-Wilsoflore scored a hit with Call to Bears on the Sul Madásh Rat for 3,316 Beleriand damage to Morale.
-Wizard's Frost: Istari Healing applied a heal to Wilsoflore restoring 2,578 points to Morale.
-Wilsoflore scored a hit with Wizard's Frost on the Sul Madásh Rat for 1,518 Frost damage to Morale.
-The Bear defeated the Sul Madásh Rat.
-The Bear scored a hit with Bear's Swipe on the Sul Madásh Rat for 288 Beleriand damage to Morale.
-Wilsoflore scored a hit with Burning Embers on the Sul Madásh Rat for 2,385 Fire damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Monstrous Sul Madásh Rat for 7,127 Lightning damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Monstrous Sul Madásh Rat for 5,119 Lightning damage to Morale.
-Wilsoflore scored a hit with Lightning Storm on the Monstrous Sul Madásh Rat for 4,262 Lightning damage to Morale.
-Wilsoflore scored a critical hit with Fierce Lightning on the Monstrous Sul Madásh Rat for 1,523 Fire damage to Morale.
-Wilsoflore scored a hit with Fierce Lightning on the Monstrous Sul Madásh Rat for 1,201 Fire damage to Morale.
-Wilsoflore scored a hit with Ents go to War on the Monstrous Sul Madásh Rat for 15,932 Beleriand damage to Morale.
-Wilsoflore scored a hit with Fierce Lightning on the Monstrous Sul Madásh Rat for 1,201 Fire damage to Morale.
-Wilsoflore scored a hit with Light of the Rising Dawn on the Monstrous Sul Madásh Rat for 282 Light damage to Morale.
-Your mighty blow defeated the Monstrous Sul Madásh Rat.
-Wilsoflore scored a hit with Sticky Gourd on the Monstrous Sul Madásh Rat for 5,203 Fire damage to Morale.
+Wilsoflore scored a hit with Wizard's Fire on the Gundabad Warrior for 1,751 Fire damage to Morale.
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 68 points to Power.
+Wilsoflore scored a hit with Ring of Fire on the Gundabad Warrior for 4,922 Fire damage to Morale.
+Wilsoflore scored a hit with Wizard's Frost on the Gundabad Warrior for 1,293 Frost damage to Morale.
+Wilsoflore scored a critical hit with Wizard's Fire Burn on the Gundabad Warrior for 675 Fire damage to Morale.
+The Gundabad Warrior scored a hit with a weak melee attack on Wilsoflore for 455 Common damage to Morale.
+Wilsoflore scored a hit with Ring of Fire on the Gundabad Warrior for 4,922 Fire damage to Morale.
+The Ring of Fire defeated the Gundabad Warrior.
+Wilsoflore scored a hit with Lightning Storm on the Gundabad Warrior for 6,226 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on the Gundabad Warrior for 4,327 Lightning damage to Morale.
+Your mighty blow defeated the Gundabad Warrior.
+Wilsoflore scored a critical hit with Lightning Storm on the Gundabad Warrior for 7,190 Lightning damage to Morale.
+The Gundabad Black-arrow scored a hit with a weak ranged attack on Wilsoflore for 443 Common damage to Morale.
+The Gundabad Black-arrow scored a hit with a moderate ranged attack on Wilsoflore for 609 Common damage to Morale.
+The Gundabad Saboteur tried to use Tar Pot on Wilsoflore but he evaded the attempt.
+The Gundabad Black-arrow scored a hit with a minor ranged attack on Wilsoflore for 553 Common damage to Morale.
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 61 points to Power.
+The Gundabad Saboteur tried to use a weak melee attack on Wilsoflore but he evaded the attempt.
+Wilsoflore scored a critical hit with Wizard's Fire on the Gundabad Saboteur for 4,248 Fire damage to Morale.
+Wilsoflore scored a hit with Light of the Rising Dawn on the Gundabad Saboteur for 312 Light damage to Morale.
+The Gundabad Black-arrow scored a hit with a weak ranged attack on Wilsoflore for 443 Common damage to Morale.
+Wilsoflore scored a hit with Wizard's Fire Burn on the Gundabad Saboteur for 482 Fire damage to Morale.
+The Gundabad Saboteur scored a hit with a minor melee attack on Wilsoflore for 538 Common damage to Morale.
+Wilsoflore scored a hit with Sticky Gourd on the Gundabad Saboteur for 5,192 Fire damage to Morale.
+The Gundabad Black-arrow scored a hit with a minor ranged attack on Wilsoflore for 553 Common damage to Morale.
+Wilsoflore scored a critical hit with Wizard's Fire Burn on the Gundabad Saboteur for 862 Fire damage to Morale.
+Wilsoflore scored a hit with Smouldering Embers on the Gundabad Saboteur for 905 Fire damage to Morale.
+Wilsoflore scored a critical hit with Sticky Gourd on the Gundabad Saboteur for 4,558 Fire damage to Morale.
+Your mighty blow defeated the Gundabad Saboteur.
+Wilsoflore scored a hit with Burning Embers on the Gundabad Saboteur for 2,543 Fire damage to Morale.
+The Gundabad Black-arrow scored a hit with a moderate ranged attack on Wilsoflore for 584 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+The Gundabad Black-arrow scored a critical hit with a weak ranged attack on Wilsoflore for 635 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+The Gundabad Black-arrow tried to use a minor ranged attack on Wilsoflore but he evaded the attempt.
+The Gundabad Black-arrow scored a hit with a weak ranged attack on Wilsoflore for 425 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+The Gundabad Black-arrow scored a hit with a moderate ranged attack on Wilsoflore for 584 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+The Gundabad Black-arrow scored a hit with a weak ranged attack on Wilsoflore for 425 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+Your mighty blow defeated the Gundabad Black-arrow.
+Wilsoflore scored a critical hit with Ents go to War on the Gundabad Black-arrow for 31,004 Beleriand damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Gundabad Black-arrow for 3,613 Fire damage to Morale.
+The Gundabad Black-arrow scored a hit with a moderate ranged attack on Wilsoflore for 584 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+Wilsoflore scored a critical hit with Power of Knowledge on the Gundabad Black-arrow.
+Wilsoflore scored a hit with Power of Knowledge on the Gundabad Black-arrow for 3,300 Lightning damage to Morale.
+Power of Knowledge applied a heal to Wilsoflore restoring 208 points to Power.
+The Gundabad Black-arrow scored a hit with a weak ranged attack on Wilsoflore for 425 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+Wilsoflore scored a hit with Power of Knowledge on the Gundabad Black-arrow for 3,179 Lightning damage to Morale.
+Power of Knowledge applied a heal to Wilsoflore restoring 195 points to Power.
+Wilsoflore scored a critical hit with Power of Knowledge on the Gundabad Black-arrow for 5,550 Lightning damage to Morale.
+Power of Knowledge applied a heal to Wilsoflore restoring 205 points to Power.
+Your mighty blow defeated the Gundabad Black-arrow.
+Wilsoflore scored a hit with Lightning Storm on the Gundabad Warrior for 6,495 Lightning damage to Morale.
+Your mighty blow defeated the Gundabad Warrior.
+Wilsoflore scored a critical hit with Lightning Storm on the Gundabad Warrior for 8,376 Lightning damage to Morale.
+Wilsoflore scored a devastating hit with Lightning Storm on the Gundabad Warrior for 9,088 Lightning damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Gundabad Black-arrow for 4,015 Fire damage to Morale.
+The Gundabad Black-arrow scored a critical hit with a minor ranged attack on Wilsoflore for 828 Common damage to Morale.
+Wilsoflore scored a hit with Light of the Rising Dawn on the Gundabad Black-arrow for 292 Light damage to Morale.
+The Gundabad Black-arrow scored a hit with a weak ranged attack on Wilsoflore for 443 Common damage to Morale.
+Wilsoflore scored a hit with Sticky Gourd on the Gundabad Black-arrow for 4,319 Fire damage to Morale.
+The Gundabad Black-arrow scored a partially evaded hit with a moderate ranged attack on Wilsoflore for 548 Common damage to Morale.
+Wilsoflore scored a hit with Smouldering Embers on the Gundabad Black-arrow for 876 Fire damage to Morale.
+Wilsoflore scored a hit with Sticky Gourd on the Gundabad Black-arrow for 3,676 Fire damage to Morale.
+Your mighty blow defeated the Gundabad Black-arrow.
+Wilsoflore scored a hit with Burning Embers on the Gundabad Black-arrow for 2,484 Fire damage to Morale.
+Your mighty blow defeated the Gundabad Black-arrow.
+Wilsoflore scored a hit with Ents go to War on the Gundabad Black-arrow for 16,822 Beleriand damage to Morale.
+Wilsoflore scored a critical hit with Light of the Rising Dawn on the Gundabad Warrior for 397 Light damage to Morale.
+The Gundabad Warrior scored a hit with a weak melee attack on Wilsoflore for 436 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+Wilsoflore scored a critical hit with Wizard's Frost on the Gundabad Warrior for 2,622 Frost damage to Morale.
+The Gundabad Warrior scored a hit with a minor melee attack on Wilsoflore for 545 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+Wilsoflore scored a hit with Burning Embers on the Gundabad Warrior for 1,919 Fire damage to Morale.
+The Gundabad Warrior scored a hit with a moderate melee attack on Wilsoflore for 600 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+Wilsoflore scored a hit with Wizard's Frost on the Gundabad Warrior for 1,231 Frost damage to Morale.
+Wilsoflore scored a critical hit with Smouldering Embers on the Gundabad Warrior for 1,690 Fire damage to Morale.
+The Gundabad Warrior scored a hit with a weak melee attack on Wilsoflore for 436 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+The Gundabad Black-arrow scored a critical hit with a minor ranged attack on Wilsoflore for 794 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+Wilsoflore scored a devastating hit with Wizard's Fire on the Gundabad Warrior for 4,588 Fire damage to Morale.
+Wilsoflore scored a critical hit with Smouldering Embers on the Gundabad Warrior for 1,704 Fire damage to Morale.
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 75 points to Power.
+The Gundabad Warrior tried to use a minor melee attack on Wilsoflore but he evaded the attempt.
+The Gundabad Warrior scored a hit with a moderate melee attack on Wilsoflore for 600 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+The Gundabad Black-arrow tried to use a weak ranged attack on Wilsoflore but he evaded the attempt.
+Wilsoflore scored a hit with Wizard's Fire Burn on the Gundabad Warrior for 402 Fire damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Gundabad Warrior for 3,043 Fire damage to Morale.
+Wilsoflore scored a hit with Cracked Earth on the Gundabad Warrior for 3,810 Fire damage to Morale.
+Wilsoflore scored a hit with Smouldering Embers on the Gundabad Warrior for 851 Fire damage to Morale.
+The Gundabad Warrior tried to use a moderate melee attack on Wilsoflore but he evaded the attempt.
+The Gundabad Warrior scored a hit with a weak melee attack on Wilsoflore for 436 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+Wilsoflore scored a critical hit with Wizard's Fire Burn on the Gundabad Warrior for 717 Fire damage to Morale.
+Your mighty blow defeated the Gundabad Warrior.
+The Gundabad Black-arrow scored a partially evaded hit with a moderate ranged attack on Wilsoflore for 526 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+Wilsoflore scored a hit with Smouldering Embers on the Gundabad Warrior for 862 Fire damage to Morale.
+The Gundabad Warrior scored a hit with a minor melee attack on Wilsoflore for 545 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Warrior.
+Wilsoflore applied a benefit with Ring of Fire on Wilsoflore.
+The Gundabad Black-arrow scored a hit with a minor ranged attack on Wilsoflore for 531 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+Wilsoflore scored a hit with Ring of Fire on the Gundabad Warrior for 5,140 Fire damage to Morale.
+The Ring of Fire defeated the Gundabad Warrior.
+The Gundabad Black-arrow scored a partially evaded hit with a moderate ranged attack on Wilsoflore for 526 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+Wilsoflore scored a hit with Wizard's Frost on the Gundabad Black-arrow for 1,412 Frost damage to Morale.
+Wilsoflore scored a hit with Light of the Rising Dawn on the Gundabad Black-arrow for 284 Light damage to Morale.
+The Gundabad Black-arrow scored a critical hit with a weak ranged attack on Wilsoflore for 635 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+Wilsoflore scored a hit with Wizard's Fire on the Gundabad Black-arrow for 1,931 Fire damage to Morale.
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 64 points to Power.
+The Gundabad Black-arrow scored a hit with a minor ranged attack on Wilsoflore for 531 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+Wilsoflore scored a critical hit with Wizard's Fire Burn on the Gundabad Black-arrow for 864 Fire damage to Morale.
+Wilsoflore scored a hit with Burning Embers on the Gundabad Black-arrow for 2,151 Fire damage to Morale.
+Wilsoflore scored a hit with Smouldering Embers on the Gundabad Black-arrow for 567 Fire damage to Morale.
+Wilsoflore scored a critical hit with Wizard's Fire on the Gundabad Black-arrow for 4,436 Fire damage to Morale.
+The Gundabad Black-arrow scored a hit with a moderate ranged attack on Wilsoflore for 584 Common damage to Morale.
+Wilsoflore reflected 122 Fire damage to the Morale of the Gundabad Black-arrow.
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 61 points to Power.
+Your mighty blow defeated the Gundabad Black-arrow.
+Wilsoflore scored a critical hit with Wizard's Fire on the Gundabad Black-arrow for 4,436 Fire damage to Morale.
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 62 points to Power.
+Wilsoflore scored a critical hit with Cracked Earth on the Gundabad Black-arrow for 7,345 Fire damage to Morale.
+The Gundabad Black-arrow scored a hit with a weak ranged attack on Wilsoflore for 443 Common damage to Morale.
+Wilsoflore scored a critical hit with Power of Knowledge on the Gundabad Black-arrow.
+Wilsoflore scored a critical hit with Power of Knowledge on the Gundabad Black-arrow for 5,551 Lightning damage to Morale.
+Power of Knowledge applied a heal to Wilsoflore restoring 196 points to Power.
+Your mighty blow defeated the Gundabad Black-arrow.
+Wilsoflore scored a hit with Lightning Storm on Graznúl for 7,798 Lightning damage to Morale.
+Wilsoflore scored a critical hit with Lightning Storm on Graznúl for 9,512 Lightning damage to Morale.
+Wilsoflore scored a hit with Lightning Storm on Graznúl for 3,715 Lightning damage to Morale.
+Wilsoflore scored a hit with Fierce Lightning on Graznúl for 1,193 Fire damage to Morale.
+Graznúl scored a hit with a melee double attack on Wilsoflore for 603 Common damage to Morale.
+Graznúl tried to use a melee double attack on Wilsoflore but he evaded the attempt.
+Wilsoflore scored a hit with Ents go to War on Graznúl for 17,221 Beleriand damage to Morale.
+Wilsoflore scored a critical hit with Fierce Lightning on Graznúl for 1,507 Fire damage to Morale.
+Wilsoflore scored a hit with Fierce Lightning on Graznúl for 1,193 Fire damage to Morale.
+Wilsoflore scored a hit with Light of the Rising Dawn on Graznúl for 254 Light damage to Morale.
+Wilsoflore scored a hit with Wizard's Fire on Graznúl for 1,932 Fire damage to Morale.
+Wilsoflore scored a hit with Fierce Lightning on Graznúl for 1,193 Fire damage to Morale.
+Wizard's Fire: Istari Power applied a heal to Wilsoflore restoring 65 points to Power.
+Your mighty blow defeated Graznúl.
+Wilsoflore scored a hit with Wizard's Frost on Graznúl for 1,575 Frost damage to Morale.
