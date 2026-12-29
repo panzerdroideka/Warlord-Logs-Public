@@ -8,7 +8,7 @@
 - `falkon`: `4:25.12.3-0ubuntu1` | APT: oppdatert (`4:25.12.3-0ubuntu1`) | Status: OK (ingen direkte treff i KEV)
 - `kdeconnect`: `25.12.3-0ubuntu1` | APT: oppdatert (`25.12.3-0ubuntu1`) | Status: OK (ingen direkte treff i KEV)
 - `openssh-server`: `1:10.2p1-2ubuntu3.8` | APT: oppdatert (`1:10.2p1-2ubuntu3.8`) | Status: **AVKLART (Not affected)** (2026-12-29) | Ref: `hxxps://ubuntu[.]com/security/CVE-2026-123158`
-  - Notes: Ubuntu 26.04 LTS resolute bruker glibc og PAM (ikke musl libc uten PAM); openssh-ssh1 er ikke installert.
+  - Notes: Ubuntu 26.04 LTS resolute bruker glibc og PAM (ikke musl libc uten PAM); openssh-ssh1 er ikke installert. (Dato sjekket: 2026-12-29)
 - `openssl`: `3.5.5-1ubuntu3.8` | APT: oppdatert (`3.5.5-1ubuntu3.8`) | Historisk KEV-treff: `CVE-2014-0160` (gammel sårbarhet, f.eks. Heartbleed — ikke antatt aktiv i Ubuntu 26.04.1 LTS) | Ref: `hxxps://ubuntu[.]com/security/CVE-2014-0160`
 - `curl`: `8.18.0-1ubuntu2.9` | APT: oppdatert (`8.18.0-1ubuntu2.9`) | Status: OK (ingen direkte treff i KEV)
 - `systemd`: `259.9-0ubuntu0.1` | APT: oppdatert (`259.9-0ubuntu0.1`) | Status: OK (ingen direkte treff i KEV)
