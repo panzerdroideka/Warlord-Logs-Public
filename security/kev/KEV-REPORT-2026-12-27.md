@@ -4,7 +4,10 @@
 
 ## Nøkkelpakker installert og potensielt utsatt for nye sårbarheter!
 
-- `falkon`: `4:25.12.3-0ubuntu1`                    ====>>>> Sårbarhet oppdaget!
+# Forslag til endringer:
+====>>>> Sårbarhet oppdaget! (Dette er ting som må forbedres til neste rapport versjon slik at synlighet og tydlighet blir bedre)
+
+- `falkon`: `4:25.12.3-0ubuntu1`                    
 - `kdeconnect`: `25.12.3-0ubuntu1`                  ====>>>> Sårbarhet oppdaget!
 - `openssh-server`: `1:10.2p1-2ubuntu3.8`           ====>>>> Sårbarhet oppdaget!
 - `openssl`: `3.5.5-1ubuntu3.8`                     ====>>>> Sårbarhet oppdaget!
